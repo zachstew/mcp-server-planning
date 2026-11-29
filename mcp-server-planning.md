@@ -180,8 +180,3 @@ The `description` tells the AI when to use the tool. The schema comes from the t
    - Test both stdio and streamable-http.
    - Try it with a real AI client and a question like "Who are the best WRs, and what do I still need?"
 6. **Final review and deployment:** Write the README listing every tool, resource, and prompt with its inputs and errors. Check that no keys appear in logs. Package it with Docker and deploy it behind HTTPS. Because the server is stateless, I can run more than one copy if needed.
-
-## Repository
-
-- **Public repository URL:** https://github.com/zachstew/mcp-server-planning
-- **File:** `mcp-server-planning.md`
